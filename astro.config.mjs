@@ -10,7 +10,7 @@ export default defineConfig({
     site: 'https://show-note.flashsoft.eu',
     integrations: [starlight({
         title: 'Show Note',
-        favicon: '/images/shownote-icon.png',
+        favicon: '/images/128_logo.png',
         customCss: ['./src/styles/custom.css'],
         head: [
             {
@@ -29,7 +29,7 @@ export default defineConfig({
             },
         ],
         logo: {
-        src: './src/assets/shownote-icon.png',
+            src: './src/assets/128_logo.webp',
         },
         plugins: [starlightThemeNext(), starlightPageActions({
             share: true

@@ -67,7 +67,7 @@ export const getGithubFile = async ({
 export const createChangeLog = async () => {
   const content = await getGithubFile({
     ...REPOSITORY,
-    path: 'CHANGELOG.md',
+    path: 'Changelog.md',
   })
 
   return `${createMDHeader({
