@@ -1,0 +1,41 @@
+---
+title: Show Note
+description: Save notes on your Android device and keep them visible when you need them.
+template: splash
+hero:
+  tagline: Your notes, ready to show.
+  image:
+    html: '<img src="/images/200_logo.png" width="128" height="128" alt="Show Note app icon" fetchpriority="high">'
+  actions:
+    - text: Get it on Google Play
+      link: https://play.google.com/store/apps/details?id=andrei0x309.ro.shownote
+      icon: external
+    - text: Getting started
+      link: /docs/
+      icon: right-arrow
+    - text: Watch the demo
+      link: /docs/demo/
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+## A note that stays on screen
+
+Save a ticket, address, pickup code, or reminder and show it on your phone without the screen going to sleep. Show Note is a lightweight Android app that stores your notes on your device.
+
+<CardGrid stagger>
+  <Card title="Ready to show" icon="open-book">
+    Open a note with the eye button to keep your screen awake while it is displayed.
+  </Card>
+  <Card title="Find it fast" icon="magnifier">
+    Search note titles, bodies, or both, and sort notes by creation date.
+  </Card>
+  <Card title="Make it yours" icon="setting">
+    Change text size, alignment, title and date visibility, and the light or dark theme.
+  </Card>
+  <Card title="Keep a backup" icon="document">
+    Export notes as JSON and import them again when you need them.
+  </Card>
+</CardGrid>
+
+Notes and backups are not encrypted. Learn more about [privacy and storage](/docs/privacy/).
